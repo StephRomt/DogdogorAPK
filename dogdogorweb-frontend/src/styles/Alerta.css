@@ -1,0 +1,29 @@
+/* ==========================================================
+   Archivo: Alerta.css
+   Proyecto: Dogdogorweb
+
+   Descripción:
+   Contiene los estilos del componente Alerta.
+========================================================== */
+
+.alerta{
+
+    width:70%;
+
+    margin:30px auto;
+
+    background:#FFF3CD;
+
+    color:#856404;
+
+    border:1px solid #FFEEBA;
+
+    padding:15px;
+
+    border-radius:8px;
+
+    text-align:center;
+
+    font-weight:bold;
+
+}

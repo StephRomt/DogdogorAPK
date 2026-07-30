@@ -1,0 +1,96 @@
+/* ==========================================================
+   Archivo: App.css
+   Proyecto: Dogdogorweb
+
+   Descripción:
+   Contiene los estilos generales de la aplicación.
+========================================================== */
+
+/* ==========================================================
+   ESTILOS GENERALES
+========================================================== */
+
+/* Configuración general */
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+/* Cuerpo de la página */
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:#F4F4F4;
+
+    color:#333;
+
+}
+
+/* Contenedor principal */
+#root{
+
+    width:100%;
+
+}
+
+/* ==========================================================
+   CONTENEDOR DEL CATÁLOGO
+========================================================== */
+
+.contenedor-productos{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+    margin:40px;
+
+}
+
+/* ==========================================================
+   PÁGINAS GENERALES
+========================================================== */
+
+.pagina{
+
+    width:80%;
+
+    margin:50px auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:10px;
+
+    text-align:center;
+
+    box-shadow:0px 5px 15px rgba(0,0,0,.15);
+
+}
+
+.pagina h2{
+
+    color:#2E7D32;
+
+    margin-bottom:20px;
+
+}
+
+.pagina p{
+
+    margin:15px 0;
+
+    font-size:18px;
+
+}

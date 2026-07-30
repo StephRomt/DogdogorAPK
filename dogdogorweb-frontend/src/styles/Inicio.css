@@ -1,0 +1,88 @@
+/**
+==========================================================
+Archivo: Inicio.css
+Proyecto: Dogdogorweb
+==========================================================
+*/
+
+.inicio{
+
+    width:90%;
+
+    margin:40px auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:12px;
+
+    text-align:center;
+
+    box-shadow:0px 5px 15px rgba(0,0,0,.15);
+
+}
+
+.inicio h2{
+
+    color:#2E7D32;
+
+    font-size:35px;
+
+    margin-bottom:15px;
+
+}
+
+.inicio>p{
+
+    color:#666;
+
+    font-size:18px;
+
+    margin-bottom:35px;
+
+}
+
+.beneficios{
+
+    display:flex;
+
+    justify-content:space-around;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+}
+
+.beneficios div{
+
+    width:250px;
+
+    padding:20px;
+
+    background:#F8F8F8;
+
+    border-radius:10px;
+
+}
+
+.beneficios div{
+
+    font-size:20px;
+
+}
+
+.beneficios h3{
+
+    margin:15px 0;
+
+    color:#2E7D32;
+
+}
+
+.beneficios p{
+
+    color:#555;
+
+}

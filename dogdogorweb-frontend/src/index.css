@@ -1,0 +1,77 @@
+/* ==========================================================
+   Proyecto: Dogdogorweb
+
+   Archivo de estilos principal.
+
+   En este archivo se definen los estilos del Header
+   y del menú de navegación.
+========================================================== */
+
+
+/* ==========================
+   HEADER
+========================== */
+
+/* Estilos del encabezado */
+header{
+
+    background-color:#2E7D32;
+    color:white;
+    text-align:center;
+    padding:25px;
+
+}
+
+/* Título principal */
+header h1{
+
+    font-size:40px;
+    margin-bottom:10px;
+
+}
+
+/* Descripción */
+header p{
+
+    font-size:18px;
+
+}
+
+
+/* ==========================
+   NAVBAR
+========================== */
+
+/* Barra de navegación */
+nav{
+
+    background-color:#1B5E20;
+    padding:15px;
+
+}
+
+/* Lista del menú */
+nav ul{
+
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    gap:40px;
+
+}
+
+/* Opciones del menú */
+nav ul li{
+
+    color:white;
+    cursor:pointer;
+    font-weight:bold;
+
+}
+
+/* Cambio de color al pasar el mouse */
+nav ul li:hover{
+
+    color:#FFD54F;
+
+}

@@ -1,0 +1,100 @@
+/**
+==========================================================
+Archivo: CardProducto.css
+Proyecto: Dogdogorweb
+==========================================================
+*/
+
+.card-producto{
+
+    width:280px;
+
+    background:white;
+
+    border-radius:12px;
+
+    padding:25px;
+
+    text-align:center;
+
+    box-shadow:0px 5px 15px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+}
+
+.card-producto:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.icono-producto{
+
+    font-size:70px;
+
+    margin-bottom:20px;
+
+}
+
+.card-producto h2{
+
+    color:#2E7D32;
+
+    margin-bottom:15px;
+
+}
+
+.card-producto p{
+
+    color:#666;
+
+    margin-bottom:20px;
+
+}
+
+.card-producto h3{
+
+    color:#E65100;
+
+    margin-bottom:20px;
+
+}
+
+.card-producto button{
+
+    width:100%;
+
+    padding:12px;
+
+    background:#2E7D32;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+}
+
+.card-producto button:hover{
+
+    background:#1B5E20;
+
+    /* ==========================================================
+   MENSAJE DE CONFIRMACIÓN
+========================================================== */
+
+.mensaje{
+
+    margin-top:15px;
+
+    color:#2E7D32;
+
+    font-weight:bold;
+
+}
+
+}

@@ -1,0 +1,49 @@
+/* ==========================================================
+   Archivo: CatalogoProductos.css
+   Proyecto: Dogdogorweb
+
+   Descripción:
+   Contiene los estilos del catálogo de productos.
+========================================================== */
+
+/* Sección principal del catálogo */
+.catalogo{
+
+    padding:40px;
+
+    text-align:center;
+
+}
+
+/* Título */
+.catalogo h2{
+
+    font-size:35px;
+
+    color:#2E7D32;
+
+    margin-bottom:10px;
+
+}
+
+/* Descripción */
+.catalogo p{
+
+    color:#555;
+
+    margin-bottom:40px;
+
+}
+
+/* Contenedor de las tarjetas */
+.contenedor-productos{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+}

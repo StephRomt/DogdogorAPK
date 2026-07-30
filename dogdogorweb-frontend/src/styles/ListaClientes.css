@@ -1,0 +1,54 @@
+/* ==========================================================
+   Archivo: ListaClientes.css
+   Proyecto: Dogdogorweb
+
+   Descripción:
+   Contiene los estilos de la lista de clientes.
+========================================================== */
+
+.lista-clientes{
+
+    width:80%;
+
+    margin:50px auto;
+
+}
+
+.lista-clientes h2{
+
+    text-align:center;
+
+    color:#2E7D32;
+
+    margin-bottom:20px;
+
+}
+
+.lista-clientes table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:white;
+
+}
+
+.lista-clientes th,
+.lista-clientes td{
+
+    border:1px solid #DDD;
+
+    padding:12px;
+
+    text-align:center;
+
+}
+
+.lista-clientes th{
+
+    background:#2E7D32;
+
+    color:white;
+
+}

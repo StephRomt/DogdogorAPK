@@ -1,0 +1,41 @@
+/* ==========================================================
+   Archivo: Navbar.css
+   Proyecto: Dogdogorweb
+
+   Descripción:
+   Contiene los estilos del menú principal de navegación.
+========================================================== */
+
+/* Barra de navegación */
+nav {
+
+    background-color: #1B5E20;
+    padding: 15px;
+
+}
+
+/* Lista principal */
+nav ul {
+
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+
+}
+
+/* Opciones del menú */
+nav ul li {
+
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+
+/* Cambio de color cuando el usuario pasa el mouse */
+nav ul li:hover {
+
+    color: #FFD54F;
+
+}
